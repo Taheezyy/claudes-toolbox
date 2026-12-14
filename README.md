@@ -53,7 +53,7 @@ The toolbox only routes. Install the skills it points to separately (sources bel
 | Plan something new (code) | `/brainstorming` |
 | Fix a bug | `/systematic-debugging` |
 | Review code | `/squad:review` |
-| Not sure | `/toolbox` + what you want |
+| Not sure | `/toolbox` + what you want (or `/toolbox` alone for this table) |
 
 ## The 10 groups
 
