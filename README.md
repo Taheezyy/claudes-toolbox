@@ -87,3 +87,7 @@ The toolbox doesn't include these skills. Each one belongs to its authors under 
 ## Licence
 
 MIT, for the toolbox itself.
+
+## Knowledge graph
+
+`graph/graph.html` is an interactive map of every group, skill, task and source repo in this toolbox (open it in a browser, works offline). `graph/graph.json` holds the data and `graph/GRAPH_REPORT.md` explains it.
